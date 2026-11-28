@@ -23,10 +23,10 @@
   {
     "id": "d99a043a372e3736",
     "name": "Clumps",
-    "description": "Clumps XP orbs together to reduce lag 382.1M Downloads | Mods",
+    "description": "Clumps XP orbs together to reduce lag 382.2M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/1289/817/256/256/638838549850518521_animated.gif",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/clumps",
-    "external_hash": "949590d62a8d9dad4daf03f603ee1a76e77719aaa9bd50e787d8a0bd2d1eb2de",
+    "external_hash": "939394c1f8a8a80ec9bdab36a35d6638e9e3ba178cda70b8c770422fac4858a3",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -38,16 +38,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:39+00:00",
     "discovered_at": "2026-08-24T21:39:39+00:00",
-    "updated_at": "2026-11-28T08:00:13+00:00",
+    "updated_at": "2026-11-28T22:50:25+00:00",
     "admin_locked": []
   },
   {
     "id": "85be45392725a9d8",
     "name": "Just Enough Items (JEI)",
-    "description": "View Items and Recipes 652.2M Downloads | Mods",
+    "description": "View Items and Recipes 652.3M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/29/69/256/256/635838945588716414.jpeg",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/jei",
-    "external_hash": "675a51d4962dace7ea1cd69f7d3d505c34061afbb533e8b8881158b357c12aa2",
+    "external_hash": "f758da4e85dc1a63ca3bd05e01e73a9c90c2ced7aa671a5286c0efe78e90aee0",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -59,16 +59,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:40+00:00",
     "discovered_at": "2026-08-24T21:39:40+00:00",
-    "updated_at": "2026-11-28T16:57:27+00:00",
+    "updated_at": "2026-11-28T22:50:16+00:00",
     "admin_locked": []
   },
   {
     "id": "b53dd674f5ba6e4c",
     "name": "Sodium",
-    "description": "The fastest and most compatible rendering optimization mod for Minecraft. Now available for both NeoForge and Fabric! 167.4M Downloads | Mods",
+    "description": "The fastest and most compatible rendering optimization mod for Minecraft. Now available for both NeoForge and Fabric! 167.5M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/284/773/256/256/637298471098686391.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/sodium",
-    "external_hash": "8fcc137855ad865fe05d54936581b0fb132e93606b289391d09efd8d34431422",
+    "external_hash": "e09600c0c0500d98b94dd398e7e7a1289bdb6f71242298e3983ba8686a1e12bb",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -80,7 +80,7 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:41+00:00",
     "discovered_at": "2026-08-24T21:39:41+00:00",
-    "updated_at": "2026-11-28T16:57:37+00:00",
+    "updated_at": "2026-11-28T22:50:26+00:00",
     "admin_locked": []
   },
   {
@@ -107,10 +107,10 @@
   {
     "id": "e75951e1fde5916c",
     "name": "FerriteCore ((Neo)Forge)",
-    "description": "Memory usage optimizations 228.8M Downloads | Mods",
+    "description": "Memory usage optimizations 228.9M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/323/941/256/256/637438748346113688.jpeg",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/ferritecore",
-    "external_hash": "43bc7ef51a1c7202c852ae55b434ef3c695d1d2eec0b93797d62f819069a105e",
+    "external_hash": "ec93afb3fc2dc85111cc10d56df8e3c2bcee705dc5d40a4e3ff8e62948ed6703",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -122,7 +122,7 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:44+00:00",
     "discovered_at": "2026-08-24T21:39:44+00:00",
-    "updated_at": "2026-11-28T08:00:20+00:00",
+    "updated_at": "2026-11-28T22:50:31+00:00",
     "admin_locked": []
   },
   {
@@ -149,10 +149,10 @@
   {
     "id": "68756bb144a81247",
     "name": "GeckoLib",
-    "description": "A 3D animation library for entities, blocks, items, armor, and more! 436.6M Downloads | Mods",
+    "description": "A 3D animation library for entities, blocks, items, armor, and more! 436.8M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/1081/393/256/256/638621132937140582.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/geckolib",
-    "external_hash": "2f45ed603110d43228df307ac3e2e412dae6b96e558fdfaeadae77842a41eb44",
+    "external_hash": "ae1df52770d0f56a1037a15c92420d0a39975462bcedd3418e16536ffd296341",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -164,16 +164,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:46+00:00",
     "discovered_at": "2026-08-24T21:39:46+00:00",
-    "updated_at": "2026-11-28T16:57:47+00:00",
+    "updated_at": "2026-11-28T22:50:38+00:00",
     "admin_locked": []
   },
   {
     "id": "adcb16f45cfd5204",
     "name": "Balm",
-    "description": "Abstraction Layer for Multi-Loader Mods 274.8M Downloads | Mods",
+    "description": "Abstraction Layer for Multi-Loader Mods 274.9M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/1107/117/256/256/638657111836546584.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/balm",
-    "external_hash": "f309d01885b8446daa8b60f8d09d000886bd7d2cb712b0fff3ac3d241dd995d6",
+    "external_hash": "52f9b083fd81a57946bb92c383761a12ed9b06e45b55e4456f77ff19d478b270",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -185,16 +185,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:48+00:00",
     "discovered_at": "2026-08-24T21:39:48+00:00",
-    "updated_at": "2026-11-28T16:57:38+00:00",
+    "updated_at": "2026-11-28T22:50:32+00:00",
     "admin_locked": []
   },
   {
     "id": "f1052268df6eb52d",
     "name": "Mouse Tweaks",
-    "description": "Enhances inventory management by adding various functions to the mouse buttons. 490.0M Downloads | Mods",
+    "description": "Enhances inventory management by adding various functions to the mouse buttons. 490.1M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/467/691/256/256/637749969243449870.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks",
-    "external_hash": "58418e86570b8e0e0c7f04b915b74f733ff9f5eb654ca1ae80f8ae1bfef8322f",
+    "external_hash": "92ea4e416f09b280abf9118748608cde7f3060897f9502dae1a0823dbdaa3fd2",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -206,16 +206,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:49+00:00",
     "discovered_at": "2026-08-24T21:39:49+00:00",
-    "updated_at": "2026-11-28T16:57:48+00:00",
+    "updated_at": "2026-11-28T22:50:21+00:00",
     "admin_locked": []
   },
   {
     "id": "ad1ff86aa5418323",
     "name": "ImmediatelyFast",
-    "description": "Speed up immediate mode rendering in Minecraft 200.9M Downloads | Mods",
+    "description": "Speed up immediate mode rendering in Minecraft 201.0M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/873/971/256/256/638294478643875692.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/immediatelyfast",
-    "external_hash": "c014534a96cd33761c95051675fb7dde5213ac7fec855fc09451e4feb629fef6",
+    "external_hash": "412c397caf388dc25b04c241ec91b96c801d6b7450f4670b34337c7600ec25e0",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -227,16 +227,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:50+00:00",
     "discovered_at": "2026-08-24T21:39:50+00:00",
-    "updated_at": "2026-11-28T16:57:42+00:00",
+    "updated_at": "2026-11-28T22:50:27+00:00",
     "admin_locked": []
   },
   {
     "id": "06061e84d99e47b3",
     "name": "Architectury API",
-    "description": "An intermediary api aimed to ease developing multiplatform mods. 358.0M Downloads | Mods",
+    "description": "An intermediary api aimed to ease developing multiplatform mods. 358.1M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/313/420/256/256/637408811378175814.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/architectury-api",
-    "external_hash": "20d72b74f299ccc080062d8c6c34c147d3f729db907df07e28727e09841ae37c",
+    "external_hash": "1982fb1557abfe31401b4dfd1bff5bdc4d3600fc055e8fc571181f47551954fa",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -248,16 +248,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:51+00:00",
     "discovered_at": "2026-08-24T21:39:51+00:00",
-    "updated_at": "2026-11-28T08:00:18+00:00",
+    "updated_at": "2026-11-28T22:50:24+00:00",
     "admin_locked": []
   },
   {
     "id": "1f7f6ca33b92d55a",
     "name": "Curios API",
-    "description": "A flexible and expandable accessory/equipment API for users and developers. 326.0M Downloads | Mods",
+    "description": "A flexible and expandable accessory/equipment API for users and developers. 326.1M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/195/772/256/256/636881112930494939.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/curios",
-    "external_hash": "a83065a7e153202a2f1f0734abcaa9116161b9b7efa8470083e57aa7bd294336",
+    "external_hash": "36fcd7c3826957cb45cf76e96f166b90e2c0906465e4d4708d3ee288e6e8678d",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -269,16 +269,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:52+00:00",
     "discovered_at": "2026-08-24T21:39:52+00:00",
-    "updated_at": "2026-11-28T16:57:34+00:00",
+    "updated_at": "2026-11-28T22:50:33+00:00",
     "admin_locked": []
   },
   {
     "id": "b868aba2069aa5e2",
     "name": "ModernFix",
-    "description": "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods! 260.3M Downloads | Mods",
+    "description": "All-in-one mod that improves performance, reduces memory usage, and fixes many bugs. Compatible with all your favorite performance mods! 260.4M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/881/436/256/256/638311693460984164.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/modernfix",
-    "external_hash": "db41f840896753945e3c3b974a398d4d5e4fe158b2a4cb3a6a9c7a6c10850f9c",
+    "external_hash": "319c3fb45c14e93176458319308b4bfd51fe763b79d122d9ca7fa861caf5a61c",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -290,16 +290,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:53+00:00",
     "discovered_at": "2026-08-24T21:39:53+00:00",
-    "updated_at": "2026-11-28T16:57:40+00:00",
+    "updated_at": "2026-11-28T22:50:28+00:00",
     "admin_locked": []
   },
   {
     "id": "697c2bfed8a1ecb3",
     "name": "Cloth Config API (Fabric/Forge/NeoForge)",
-    "description": "Config Screen API for Minecraft 391.0M Downloads | Mods",
+    "description": "Config Screen API for Minecraft 391.1M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/282/467/256/256/637289313020452406.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/cloth-config",
-    "external_hash": "ef8f73aae5b771e08f1fd3560c99d91a032582180d86a4e145398b6e66a98d08",
+    "external_hash": "6868b04867619dd8e6ecb25b2ed1b1e6f00a24e37dd3e7a0a1d89b9efb79757d",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -311,7 +311,7 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:55+00:00",
     "discovered_at": "2026-08-24T21:39:55+00:00",
-    "updated_at": "2026-11-28T16:57:29+00:00",
+    "updated_at": "2026-11-28T22:50:20+00:00",
     "admin_locked": []
   },
   {
@@ -359,10 +359,10 @@
   {
     "id": "34d247df9b60ae22",
     "name": "Entity Culling Fabric/Forge",
-    "description": "Using async path-tracing to hide BlockEntities/Entities that are not visible 244.2M Downloads | Mods",
+    "description": "Using async path-tracing to hide BlockEntities/Entities that are not visible 244.3M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/345/318/256/256/637492631463701682.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/entityculling",
-    "external_hash": "f9b315d95b955f78bc2bacbf3b7ff3d6e266b5631473f59879bd5c02bb67906b",
+    "external_hash": "48597e3de2154cb3b43482d273efb70a318fa2c1af7d18121823ad107ecaeab8",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -374,16 +374,16 @@
     "categories": [],
     "published_at": "2026-08-24T21:39:58+00:00",
     "discovered_at": "2026-08-24T21:39:58+00:00",
-    "updated_at": "2026-11-28T16:57:28+00:00",
+    "updated_at": "2026-11-28T22:50:37+00:00",
     "admin_locked": []
   },
   {
     "id": "bb50c029c6152003",
     "name": "Moonlight Lib",
-    "description": "Forge and Fabric lightweight library with utilities such as custom Villagers AI, data driven trades, global datapack, custom Map Markers, First and third person item animations, dynamic assets generation, dynamic registration & more 309.6M Downloads | Mods",
+    "description": "Forge and Fabric lightweight library with utilities such as custom Villagers AI, data driven trades, global datapack, custom Map Markers, First and third person item animations, dynamic assets generation, dynamic registration & more 309.7M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/402/662/256/256/637610797055895331.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/selene",
-    "external_hash": "59f557353cc4e682b57f156c8c12e6728e13204cb225e68eb4b9022aefca76f1",
+    "external_hash": "2d40609f6369b848eae98bbee1903b837cfaeaea1ab21fedaf7bb05c8cb41ec9",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -395,7 +395,7 @@
     "categories": [],
     "published_at": "2026-08-24T21:40:00+00:00",
     "discovered_at": "2026-08-24T21:40:00+00:00",
-    "updated_at": "2026-11-28T16:57:45+00:00",
+    "updated_at": "2026-11-28T22:50:36+00:00",
     "admin_locked": []
   },
   {
@@ -855,7 +855,7 @@
     },
     "is_verified": true,
     "author": "jellysquid3",
-    "downloads": 257525711,
+    "downloads": 258006507,
     "categories": [
       "fabric",
       "neoforge",
@@ -905,7 +905,7 @@
     ],
     "published_at": "2021-01-03T00:53:34.185936+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-11-28T08:01:15+00:00",
+    "updated_at": "2026-11-28T22:51:27+00:00",
     "admin_locked": []
   },
   {
@@ -5616,7 +5616,7 @@
     },
     "is_verified": true,
     "author": "jaredlll08",
-    "downloads": 43422302,
+    "downloads": 43491295,
     "categories": [
       "fabric",
       "forge",
@@ -5688,7 +5688,7 @@
     ],
     "published_at": "2023-06-09T23:49:05.550472+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-11-28T08:01:16+00:00",
+    "updated_at": "2026-11-28T22:51:28+00:00",
     "admin_locked": []
   },
   {
@@ -7567,10 +7567,10 @@
   {
     "id": "c0f1554e4a8dabdc",
     "name": "Xaero's Minimap",
-    "description": "Displays the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked. 263.8M Downloads | Mods",
+    "description": "Displays the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked. 263.9M Downloads | Mods",
     "image_url": "https://media.forgecdn.net/avatars/thumbnails/92/854/256/256/636258666554688823.png",
     "external_url": "https://www.curseforge.com/minecraft/mc-mods/xaeros-minimap",
-    "external_hash": "82b4debd11f10de9089bcb3b637163edb4777f16704e58182867d697acbf7935",
+    "external_hash": "0d1a3cbc3cd382db8be699db1842406db15d89b19e862e701d3be7fb4585590e",
     "category": "mods",
     "source": {
       "name": "CurseForge",
@@ -7582,7 +7582,7 @@
     "categories": [],
     "published_at": "2026-09-03T11:23:38+00:00",
     "discovered_at": "2026-09-03T11:23:38+00:00",
-    "updated_at": "2026-11-28T16:57:46+00:00",
+    "updated_at": "2026-11-28T22:50:19+00:00",
     "admin_locked": []
   },
   {
