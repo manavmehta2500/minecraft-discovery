@@ -433,7 +433,7 @@
     },
     "is_verified": true,
     "author": "modmuss50",
-    "downloads": 295386704,
+    "downloads": 295434542,
     "categories": [
       "fabric",
       "library",
@@ -827,6 +827,7 @@
       "mc_version:26.4-pre-1",
       "mc_version:26.4-pre-2",
       "mc_version:26.4-pre-3",
+      "mc_version:26.4-rc-1",
       "mc_version:26.4-snapshot-1",
       "mc_version:26.4-snapshot-10",
       "mc_version:26.4-snapshot-2",
@@ -840,7 +841,7 @@
     ],
     "published_at": "2021-01-22T11:04:41.419169+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-04T15:00:50+00:00",
+    "updated_at": "2026-12-04T22:35:19+00:00",
     "admin_locked": []
   },
   {
