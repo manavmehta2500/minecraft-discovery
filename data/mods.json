@@ -433,7 +433,7 @@
     },
     "is_verified": true,
     "author": "modmuss50",
-    "downloads": 295261191,
+    "downloads": 295386704,
     "categories": [
       "fabric",
       "library",
@@ -840,7 +840,7 @@
     ],
     "published_at": "2021-01-22T11:04:41.419169+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-04T06:03:40+00:00",
+    "updated_at": "2026-12-04T15:00:50+00:00",
     "admin_locked": []
   },
   {
@@ -4071,7 +4071,7 @@
     },
     "is_verified": true,
     "author": "BlayTheNinth",
-    "downloads": 66056119,
+    "downloads": 66063202,
     "categories": [
       "fabric",
       "forge",
@@ -4110,7 +4110,7 @@
     ],
     "published_at": "2022-06-14T18:11:16.556742+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-04T06:03:41+00:00",
+    "updated_at": "2026-12-04T15:00:51+00:00",
     "admin_locked": []
   },
   {
