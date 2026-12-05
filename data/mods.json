@@ -1205,7 +1205,7 @@
     },
     "is_verified": true,
     "author": "Prospector",
-    "downloads": 166035122,
+    "downloads": 166183453,
     "categories": [
       "fabric",
       "quilt",
@@ -1390,6 +1390,7 @@
       "mc_version:26.3-rc-1",
       "mc_version:26.3-snapshot-5",
       "mc_version:26.4-pre-2",
+      "mc_version:26.4-rc-1",
       "mc_version:26.4-snapshot-1",
       "mc_version:26.4-snapshot-3",
       "mc_version:26.4-snapshot-6",
@@ -1398,7 +1399,7 @@
     ],
     "published_at": "2020-11-06T05:11:04.725058+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-05T04:27:35+00:00",
+    "updated_at": "2026-12-05T14:28:52+00:00",
     "admin_locked": []
   },
   {
@@ -2650,7 +2651,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 87973110,
+    "downloads": 88058539,
     "categories": [
       "fabric",
       "forge",
@@ -2711,7 +2712,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-05T04:27:35+00:00",
+    "updated_at": "2026-12-05T14:28:52+00:00",
     "admin_locked": []
   },
   {
