@@ -858,7 +858,7 @@
     },
     "is_verified": true,
     "author": "jellysquid3",
-    "downloads": 260001414,
+    "downloads": 260406614,
     "categories": [
       "fabric",
       "neoforge",
@@ -908,7 +908,7 @@
     ],
     "published_at": "2021-01-03T00:53:34.185936+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-05T04:27:35+00:00",
+    "updated_at": "2026-12-05T22:21:37+00:00",
     "admin_locked": []
   },
   {
@@ -2651,7 +2651,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 88058539,
+    "downloads": 88073470,
     "categories": [
       "fabric",
       "forge",
@@ -2712,7 +2712,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-05T14:28:52+00:00",
+    "updated_at": "2026-12-05T22:21:37+00:00",
     "admin_locked": []
   },
   {
