@@ -1416,7 +1416,7 @@
     },
     "is_verified": true,
     "author": "jellysquid3",
-    "downloads": 148843857,
+    "downloads": 149026732,
     "categories": [
       "fabric",
       "neoforge",
@@ -1463,7 +1463,7 @@
     ],
     "published_at": "2021-01-03T00:56:52.292581+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-06T04:00:33+00:00",
+    "updated_at": "2026-12-06T21:56:41+00:00",
     "admin_locked": []
   },
   {
@@ -3707,7 +3707,7 @@
     },
     "is_verified": true,
     "author": "Keksuccino",
-    "downloads": 71781837,
+    "downloads": 71839339,
     "categories": [
       "fabric",
       "forge",
@@ -3748,7 +3748,7 @@
     ],
     "published_at": "2022-11-25T22:04:54.768104+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-06T04:00:34+00:00",
+    "updated_at": "2026-12-06T21:56:42+00:00",
     "admin_locked": []
   },
   {
@@ -3884,7 +3884,7 @@
     },
     "is_verified": true,
     "author": "Patbox",
-    "downloads": 78490774,
+    "downloads": 78622289,
     "categories": [
       "fabric",
       "library",
@@ -3941,11 +3941,12 @@
       "mc_version:26.2-pre-1",
       "mc_version:26.3",
       "mc_version:26.3-pre-3",
+      "mc_version:26.4-rc-1",
       "mc_version:26w14a"
     ],
     "published_at": "2023-05-07T21:31:58.154280+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-06T04:00:33+00:00",
+    "updated_at": "2026-12-06T21:56:41+00:00",
     "admin_locked": []
   },
   {
@@ -5121,7 +5122,7 @@
     },
     "is_verified": true,
     "author": "MehVahdJukaar",
-    "downloads": 44620782,
+    "downloads": 44663388,
     "categories": [
       "fabric",
       "forge",
@@ -5145,7 +5146,7 @@
     ],
     "published_at": "2022-06-21T07:56:14.814685+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-06T04:00:34+00:00",
+    "updated_at": "2026-12-06T21:56:42+00:00",
     "admin_locked": []
   },
   {
