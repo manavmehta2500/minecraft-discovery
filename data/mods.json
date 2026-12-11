@@ -3261,7 +3261,7 @@
     },
     "is_verified": true,
     "author": "Snownee",
-    "downloads": 76474228,
+    "downloads": 76479234,
     "categories": [
       "fabric",
       "forge",
@@ -3351,7 +3351,7 @@
     ],
     "published_at": "2022-12-11T14:21:53.979193+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-11T00:20:04+00:00",
+    "updated_at": "2026-12-11T16:31:00+00:00",
     "admin_locked": []
   },
   {
@@ -3863,7 +3863,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 73484268,
+    "downloads": 73537319,
     "categories": [
       "fabric",
       "forge",
@@ -3903,7 +3903,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-11T00:20:04+00:00",
+    "updated_at": "2026-12-11T16:31:00+00:00",
     "admin_locked": []
   },
   {
@@ -4501,7 +4501,7 @@
     },
     "is_verified": true,
     "author": "creativemd",
-    "downloads": 57566966,
+    "downloads": 57608113,
     "categories": [
       "fabric",
       "forge",
@@ -4539,7 +4539,7 @@
     ],
     "published_at": "2021-08-17T09:10:08.972681+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-11T00:20:04+00:00",
+    "updated_at": "2026-12-11T16:31:00+00:00",
     "admin_locked": []
   },
   {
@@ -5616,7 +5616,7 @@
     },
     "is_verified": true,
     "author": "creativemd",
-    "downloads": 42427201,
+    "downloads": 42439372,
     "categories": [
       "decoration",
       "fabric",
@@ -5657,7 +5657,7 @@
     ],
     "published_at": "2021-08-17T09:26:03.852346+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-11T00:20:05+00:00",
+    "updated_at": "2026-12-11T16:31:02+00:00",
     "admin_locked": []
   },
   {
