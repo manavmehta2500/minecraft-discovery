@@ -1888,7 +1888,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 124775025,
+    "downloads": 124817897,
     "categories": [
       "adventure",
       "fabric",
@@ -1944,7 +1944,7 @@
     ],
     "published_at": "2023-04-22T18:06:33.825340+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-15T02:06:28+00:00",
+    "updated_at": "2026-12-15T21:49:18+00:00",
     "admin_locked": []
   },
   {
@@ -2133,7 +2133,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 109684381,
+    "downloads": 109723906,
     "categories": [
       "adventure",
       "fabric",
@@ -2189,7 +2189,7 @@
     ],
     "published_at": "2023-04-22T18:06:37.599573+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-15T02:06:28+00:00",
+    "updated_at": "2026-12-15T21:49:18+00:00",
     "admin_locked": []
   },
   {
@@ -2675,7 +2675,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 89200714,
+    "downloads": 89258844,
     "categories": [
       "fabric",
       "forge",
@@ -2737,7 +2737,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-15T02:06:28+00:00",
+    "updated_at": "2026-12-15T21:49:18+00:00",
     "admin_locked": []
   },
   {
@@ -3262,7 +3262,7 @@
     },
     "is_verified": true,
     "author": "Snownee",
-    "downloads": 76916802,
+    "downloads": 76945800,
     "categories": [
       "fabric",
       "forge",
@@ -3352,7 +3352,7 @@
     ],
     "published_at": "2022-12-11T14:21:53.979193+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-15T02:06:29+00:00",
+    "updated_at": "2026-12-15T21:49:19+00:00",
     "admin_locked": []
   },
   {
@@ -6058,7 +6058,7 @@
     },
     "is_verified": true,
     "author": "ishland",
-    "downloads": 44018579,
+    "downloads": 44067151,
     "categories": [
       "fabric",
       "optimization",
@@ -6340,11 +6340,12 @@
       "mc_version:26.4-snapshot-9",
       "mc_version:26.4.1-rc-1",
       "mc_version:26.4.1-rc-2",
+      "mc_version:26.4.1-rc-3",
       "mc_version:26w14a"
     ],
     "published_at": "2021-10-02T10:14:46.020070+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-15T02:06:30+00:00",
+    "updated_at": "2026-12-15T21:49:21+00:00",
     "admin_locked": []
   },
   {
