@@ -1961,7 +1961,7 @@
     },
     "is_verified": true,
     "author": "Traben",
-    "downloads": 116451187,
+    "downloads": 116500657,
     "categories": [
       "decoration",
       "fabric",
@@ -2025,7 +2025,7 @@
     ],
     "published_at": "2022-01-26T02:02:53.096382+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-16T09:52:51+00:00",
+    "updated_at": "2026-12-16T19:57:32+00:00",
     "admin_locked": []
   },
   {
@@ -3865,7 +3865,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 74137564,
+    "downloads": 74185039,
     "categories": [
       "fabric",
       "forge",
@@ -3905,7 +3905,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-16T09:52:52+00:00",
+    "updated_at": "2026-12-16T19:57:33+00:00",
     "admin_locked": []
   },
   {
@@ -6060,7 +6060,7 @@
     },
     "is_verified": true,
     "author": "ishland",
-    "downloads": 44093873,
+    "downloads": 44149833,
     "categories": [
       "fabric",
       "optimization",
@@ -6343,11 +6343,12 @@
       "mc_version:26.4.1-rc-1",
       "mc_version:26.4.1-rc-2",
       "mc_version:26.4.1-rc-3",
+      "mc_version:26.4.1-rc-4",
       "mc_version:26w14a"
     ],
     "published_at": "2021-10-02T10:14:46.020070+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-16T09:52:53+00:00",
+    "updated_at": "2026-12-16T19:57:35+00:00",
     "admin_locked": []
   },
   {
