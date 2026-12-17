@@ -433,7 +433,7 @@
     },
     "is_verified": true,
     "author": "modmuss50",
-    "downloads": 302642453,
+    "downloads": 302857872,
     "categories": [
       "fabric",
       "library",
@@ -846,7 +846,7 @@
     ],
     "published_at": "2021-01-22T11:04:41.419169+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-17T01:27:34+00:00",
+    "updated_at": "2026-12-17T15:52:57+00:00",
     "admin_locked": []
   },
   {
@@ -1891,7 +1891,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 125030997,
+    "downloads": 125075459,
     "categories": [
       "adventure",
       "fabric",
@@ -1947,7 +1947,7 @@
     ],
     "published_at": "2023-04-22T18:06:33.825340+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-17T01:27:34+00:00",
+    "updated_at": "2026-12-17T15:52:57+00:00",
     "admin_locked": []
   },
   {
@@ -2136,7 +2136,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 109917053,
+    "downloads": 109957552,
     "categories": [
       "adventure",
       "fabric",
@@ -2192,7 +2192,7 @@
     ],
     "published_at": "2023-04-22T18:06:37.599573+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-17T01:27:34+00:00",
+    "updated_at": "2026-12-17T15:52:57+00:00",
     "admin_locked": []
   },
   {
@@ -2678,7 +2678,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 89402094,
+    "downloads": 89457601,
     "categories": [
       "fabric",
       "forge",
@@ -2740,7 +2740,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-17T01:27:34+00:00",
+    "updated_at": "2026-12-17T15:52:57+00:00",
     "admin_locked": []
   },
   {
@@ -2882,7 +2882,7 @@
     },
     "is_verified": true,
     "author": "Gecko",
-    "downloads": 81702391,
+    "downloads": 81714126,
     "categories": [
       "fabric",
       "forge",
@@ -2929,7 +2929,7 @@
     ],
     "published_at": "2022-08-07T03:30:16.186586+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-17T08:34:29+00:00",
+    "updated_at": "2026-12-17T15:52:57+00:00",
     "admin_locked": []
   },
   {
