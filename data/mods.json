@@ -2693,7 +2693,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 89507932,
+    "downloads": 89576700,
     "categories": [
       "fabric",
       "forge",
@@ -2755,7 +2755,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-18T00:45:36+00:00",
+    "updated_at": "2026-12-18T19:00:12+00:00",
     "admin_locked": []
   },
   {
@@ -3887,7 +3887,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 74404540,
+    "downloads": 74443997,
     "categories": [
       "fabric",
       "forge",
@@ -3928,7 +3928,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-18T14:00:05+00:00",
+    "updated_at": "2026-12-18T19:00:13+00:00",
     "admin_locked": []
   },
   {
@@ -4262,7 +4262,7 @@
     },
     "is_verified": true,
     "author": "Aizistral",
-    "downloads": 64323714,
+    "downloads": 64368602,
     "categories": [
       "fabric",
       "forge",
@@ -4307,11 +4307,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-06-17T13:03:46.492544+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-18T00:45:37+00:00",
+    "updated_at": "2026-12-18T19:00:13+00:00",
     "admin_locked": []
   },
   {
