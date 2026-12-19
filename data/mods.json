@@ -2055,7 +2055,7 @@
     },
     "is_verified": true,
     "author": "shedaniel",
-    "downloads": 113499367,
+    "downloads": 113621575,
     "categories": [
       "fabric",
       "forge",
@@ -2125,11 +2125,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2020-11-16T10:40:17.116288+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-19T02:18:28+00:00",
+    "updated_at": "2026-12-19T19:53:18+00:00",
     "admin_locked": []
   },
   {
@@ -2638,7 +2639,7 @@
     },
     "is_verified": true,
     "author": "embeddedt",
-    "downloads": 87708430,
+    "downloads": 87808542,
     "categories": [
       "fabric",
       "forge",
@@ -2678,7 +2679,7 @@
     ],
     "published_at": "2023-04-18T00:08:34.429392+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-19T02:18:28+00:00",
+    "updated_at": "2026-12-19T19:53:18+00:00",
     "admin_locked": []
   },
   {
@@ -2695,7 +2696,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 89629432,
+    "downloads": 89735637,
     "categories": [
       "fabric",
       "forge",
@@ -2757,7 +2758,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-19T02:18:28+00:00",
+    "updated_at": "2026-12-19T19:53:18+00:00",
     "admin_locked": []
   },
   {
@@ -5020,7 +5021,7 @@
     },
     "is_verified": true,
     "author": "thosea",
-    "downloads": 51197006,
+    "downloads": 51281888,
     "categories": [
       "fabric",
       "forge",
@@ -5054,11 +5055,12 @@
       "mc_version:26.2",
       "mc_version:26.3",
       "mc_version:26.4",
-      "mc_version:26.4-pre-2"
+      "mc_version:26.4-pre-2",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-12-04T21:20:58.458128+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-19T02:18:29+00:00",
+    "updated_at": "2026-12-19T19:53:20+00:00",
     "admin_locked": []
   },
   {
