@@ -3890,7 +3890,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 74592194,
+    "downloads": 74652524,
     "categories": [
       "fabric",
       "forge",
@@ -3931,7 +3931,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-19T15:30:13+00:00",
+    "updated_at": "2026-12-19T23:10:01+00:00",
     "admin_locked": []
   },
   {
@@ -5670,7 +5670,7 @@
     },
     "is_verified": true,
     "author": "creativemd",
-    "downloads": 42758670,
+    "downloads": 42808343,
     "categories": [
       "decoration",
       "fabric",
@@ -5711,7 +5711,7 @@
     ],
     "published_at": "2021-08-17T09:26:03.852346+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-19T02:18:30+00:00",
+    "updated_at": "2026-12-19T23:10:03+00:00",
     "admin_locked": []
   },
   {
