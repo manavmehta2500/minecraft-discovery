@@ -1899,7 +1899,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 125309315,
+    "downloads": 125363493,
     "categories": [
       "adventure",
       "fabric",
@@ -1951,11 +1951,12 @@
       "mc_version:26.3",
       "mc_version:26.3-rc-2",
       "mc_version:26.3-rc-3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-04-22T18:06:33.825340+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-19T02:18:28+00:00",
+    "updated_at": "2026-12-19T09:24:16+00:00",
     "admin_locked": []
   },
   {
@@ -2145,7 +2146,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 110171163,
+    "downloads": 110220954,
     "categories": [
       "adventure",
       "fabric",
@@ -2197,11 +2198,12 @@
       "mc_version:26.3",
       "mc_version:26.3-rc-2",
       "mc_version:26.3-rc-3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-04-22T18:06:37.599573+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-19T02:18:28+00:00",
+    "updated_at": "2026-12-19T09:24:16+00:00",
     "admin_locked": []
   },
   {
@@ -5207,7 +5209,7 @@
     },
     "is_verified": true,
     "author": "MehVahdJukaar",
-    "downloads": 45264269,
+    "downloads": 45271033,
     "categories": [
       "fabric",
       "forge",
@@ -5231,7 +5233,7 @@
     ],
     "published_at": "2022-06-21T07:56:14.814685+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-19T02:18:29+00:00",
+    "updated_at": "2026-12-19T09:24:17+00:00",
     "admin_locked": []
   },
   {
@@ -5248,7 +5250,7 @@
     },
     "is_verified": true,
     "author": "Adubbz",
-    "downloads": 45365074,
+    "downloads": 45398188,
     "categories": [
       "fabric",
       "forge",
@@ -5286,11 +5288,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-03-04T07:46:44.901915+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-19T02:18:29+00:00",
+    "updated_at": "2026-12-19T09:24:17+00:00",
     "admin_locked": []
   },
   {
@@ -5520,7 +5523,7 @@
     },
     "is_verified": true,
     "author": "jaredlll08",
-    "downloads": 44935554,
+    "downloads": 44955206,
     "categories": [
       "fabric",
       "forge",
@@ -5558,11 +5561,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-06-09T23:49:02.305343+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-19T02:18:29+00:00",
+    "updated_at": "2026-12-19T09:24:17+00:00",
     "admin_locked": []
   },
   {
@@ -5720,7 +5724,7 @@
     },
     "is_verified": true,
     "author": "jaredlll08",
-    "downloads": 44797581,
+    "downloads": 44819871,
     "categories": [
       "fabric",
       "forge",
@@ -5789,11 +5793,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-06-09T23:49:05.550472+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-19T02:18:29+00:00",
+    "updated_at": "2026-12-19T09:24:17+00:00",
     "admin_locked": []
   },
   {
@@ -5876,7 +5881,7 @@
     },
     "is_verified": true,
     "author": "jaredlll08",
-    "downloads": 45196134,
+    "downloads": 45222870,
     "categories": [
       "fabric",
       "forge",
@@ -5933,11 +5938,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-06-09T23:48:35.117961+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-19T02:18:29+00:00",
+    "updated_at": "2026-12-19T09:24:17+00:00",
     "admin_locked": []
   },
   {
