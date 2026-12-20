@@ -2697,7 +2697,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 89796717,
+    "downloads": 89864160,
     "categories": [
       "fabric",
       "forge",
@@ -2760,7 +2760,7 @@
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T08:20:46+00:00",
+    "updated_at": "2026-12-20T15:18:19+00:00",
     "admin_locked": []
   },
   {
@@ -5145,7 +5145,7 @@
     },
     "is_verified": true,
     "author": "Jerozgen",
-    "downloads": 46281311,
+    "downloads": 46320662,
     "categories": [
       "fabric",
       "optimization",
@@ -5199,7 +5199,7 @@
     ],
     "published_at": "2021-09-14T13:47:46.722392+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-20T01:59:28+00:00",
+    "updated_at": "2026-12-20T15:18:20+00:00",
     "admin_locked": []
   },
   {
@@ -6652,7 +6652,7 @@
     },
     "is_verified": true,
     "author": "Forstride",
-    "downloads": 39944414,
+    "downloads": 39963441,
     "categories": [
       "adventure",
       "decoration",
@@ -6709,11 +6709,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-11-19T19:41:58.508068+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-20T01:59:29+00:00",
+    "updated_at": "2026-12-20T15:18:21+00:00",
     "admin_locked": []
   },
   {
