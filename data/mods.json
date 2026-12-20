@@ -998,7 +998,7 @@
     },
     "is_verified": true,
     "author": "shedaniel",
-    "downloads": 196239850,
+    "downloads": 196571381,
     "categories": [
       "fabric",
       "forge",
@@ -1062,11 +1062,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-04-21T10:29:41.555173+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T20:09:29+00:00",
     "admin_locked": []
   },
   {
@@ -2968,7 +2969,7 @@
     },
     "is_verified": true,
     "author": "henkelmax",
-    "downloads": 80999396,
+    "downloads": 81139218,
     "categories": [
       "adventure",
       "bukkit",
@@ -3271,7 +3272,7 @@
     ],
     "published_at": "2021-11-15T12:29:48.239701+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T20:09:29+00:00",
     "admin_locked": []
   },
   {
@@ -3829,7 +3830,7 @@
     },
     "is_verified": true,
     "author": "Fuzs",
-    "downloads": 74915544,
+    "downloads": 75010379,
     "categories": [
       "fabric",
       "forge",
@@ -3872,11 +3873,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2021-12-03T10:23:02.288424+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-20T01:59:28+00:00",
+    "updated_at": "2026-12-20T20:09:31+00:00",
     "admin_locked": []
   },
   {
@@ -4032,7 +4034,7 @@
     },
     "is_verified": true,
     "author": "Fuzs",
-    "downloads": 69387155,
+    "downloads": 69457632,
     "categories": [
       "fabric",
       "forge",
@@ -4063,11 +4065,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-07-06T18:55:14.270853+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-20T01:59:28+00:00",
+    "updated_at": "2026-12-20T20:09:31+00:00",
     "admin_locked": []
   },
   {
@@ -6550,7 +6553,7 @@
     },
     "is_verified": true,
     "author": "Vazkii",
-    "downloads": 38471015,
+    "downloads": 38512895,
     "categories": [
       "fabric",
       "forge",
@@ -6581,7 +6584,7 @@
     ],
     "published_at": "2021-12-23T21:23:57.938115+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-20T01:59:29+00:00",
+    "updated_at": "2026-12-20T20:09:32+00:00",
     "admin_locked": []
   },
   {
@@ -6652,7 +6655,7 @@
     },
     "is_verified": true,
     "author": "Forstride",
-    "downloads": 39963441,
+    "downloads": 39985243,
     "categories": [
       "adventure",
       "decoration",
@@ -6714,7 +6717,7 @@
     ],
     "published_at": "2023-11-19T19:41:58.508068+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-20T15:18:21+00:00",
+    "updated_at": "2026-12-20T20:09:32+00:00",
     "admin_locked": []
   },
   {
