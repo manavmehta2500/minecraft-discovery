@@ -1158,7 +1158,7 @@
     },
     "is_verified": true,
     "author": "malte0811",
-    "downloads": 176543710,
+    "downloads": 176639862,
     "categories": [
       "fabric",
       "forge",
@@ -1199,11 +1199,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2021-04-03T07:04:43.971189+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T08:20:46+00:00",
     "admin_locked": []
   },
   {
@@ -1973,7 +1974,7 @@
     },
     "is_verified": true,
     "author": "Traben",
-    "downloads": 117231739,
+    "downloads": 117266383,
     "categories": [
       "decoration",
       "fabric",
@@ -2038,7 +2039,7 @@
     ],
     "published_at": "2022-01-26T02:02:53.096382+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T08:20:46+00:00",
     "admin_locked": []
   },
   {
@@ -2290,7 +2291,7 @@
     },
     "is_verified": true,
     "author": "Traben",
-    "downloads": 111087339,
+    "downloads": 111121794,
     "categories": [
       "decoration",
       "fabric",
@@ -2344,7 +2345,7 @@
     ],
     "published_at": "2023-04-03T00:59:48.707746+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T08:20:46+00:00",
     "admin_locked": []
   },
   {
@@ -2696,7 +2697,7 @@
     },
     "is_verified": true,
     "author": "mezz",
-    "downloads": 89782547,
+    "downloads": 89796717,
     "categories": [
       "fabric",
       "forge",
@@ -2754,11 +2755,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-01-29T05:17:57.073755+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T08:20:46+00:00",
     "admin_locked": []
   },
   {
@@ -4846,7 +4848,7 @@
     },
     "is_verified": true,
     "author": "Darkhax",
-    "downloads": 50950862,
+    "downloads": 50957229,
     "categories": [
       "fabric",
       "forge",
@@ -4893,11 +4895,13 @@
       "mc_version:26.1.1",
       "mc_version:26.1.2",
       "mc_version:26.2",
-      "mc_version:26.3"
+      "mc_version:26.3",
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-06-09T23:52:07.518348+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-20T01:59:28+00:00",
+    "updated_at": "2026-12-20T08:20:47+00:00",
     "admin_locked": []
   },
   {
