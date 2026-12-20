@@ -2845,7 +2845,7 @@
     },
     "is_verified": true,
     "author": "Pepper_Bell",
-    "downloads": 83516136,
+    "downloads": 83632799,
     "categories": [
       "decoration",
       "fabric",
@@ -2883,11 +2883,13 @@
       "mc_version:26.1.1",
       "mc_version:26.1.2",
       "mc_version:26.2",
-      "mc_version:26.3"
+      "mc_version:26.3",
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2021-09-25T20:27:10.714654+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-20T01:59:27+00:00",
+    "updated_at": "2026-12-20T23:40:42+00:00",
     "admin_locked": []
   },
   {
@@ -3895,7 +3897,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 74661221,
+    "downloads": 74807744,
     "categories": [
       "fabric",
       "forge",
@@ -3936,7 +3938,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-20T01:59:28+00:00",
+    "updated_at": "2026-12-20T23:40:44+00:00",
     "admin_locked": []
   },
   {
