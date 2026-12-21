@@ -3898,7 +3898,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 74817620,
+    "downloads": 74914653,
     "categories": [
       "fabric",
       "forge",
@@ -3939,7 +3939,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-21T05:52:26+00:00",
+    "updated_at": "2026-12-21T23:06:01+00:00",
     "admin_locked": []
   },
   {
@@ -6116,7 +6116,7 @@
     },
     "is_verified": true,
     "author": "ishland",
-    "downloads": 44548199,
+    "downloads": 44610693,
     "categories": [
       "fabric",
       "optimization",
@@ -6405,7 +6405,7 @@
     ],
     "published_at": "2021-10-02T10:14:46.020070+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-21T05:52:28+00:00",
+    "updated_at": "2026-12-21T23:06:03+00:00",
     "admin_locked": []
   },
   {
@@ -6597,10 +6597,10 @@
   {
     "id": "02094e4a0d58b1ac",
     "name": "Resourceful Lib",
-    "description": "Resourceful Lib",
+    "description": "Resourceful Lib is a modding library that contains valuable utilities and APIs developed by Team Resourceful.",
     "image_url": "https://cdn.modrinth.com/data/G1hIVOrD/52130f41d05162ce6d7d1832a47d3c238d102632_96.webp",
     "external_url": "https://modrinth.com/mod/resourceful-lib",
-    "external_hash": "5672cd4a8e8782672276cf4e1c697d2c7e4f46b4cbc0fddde759387d05d30856",
+    "external_hash": "9266fdf76435355545e541dccfb1809178c918654de618275b660b4a45046ec0",
     "category": "mods",
     "source": {
       "name": "Modrinth",
@@ -6608,7 +6608,7 @@
     },
     "is_verified": true,
     "author": "ThatGravyBoat",
-    "downloads": 39053168,
+    "downloads": 39092247,
     "categories": [
       "fabric",
       "forge",
@@ -6645,7 +6645,7 @@
     ],
     "published_at": "2022-11-17T00:56:41.383965+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-21T05:52:28+00:00",
+    "updated_at": "2026-12-21T23:06:03+00:00",
     "admin_locked": []
   },
   {
