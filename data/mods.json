@@ -3773,7 +3773,7 @@
     },
     "is_verified": true,
     "author": "Keksuccino",
-    "downloads": 72794351,
+    "downloads": 72821251,
     "categories": [
       "fabric",
       "forge",
@@ -3811,11 +3811,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-11-25T22:04:54.768104+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-21T05:52:26+00:00",
+    "updated_at": "2026-12-21T15:43:46+00:00",
     "admin_locked": []
   },
   {
@@ -4089,7 +4090,7 @@
     },
     "is_verified": true,
     "author": "Keksuccino",
-    "downloads": 68607592,
+    "downloads": 68637843,
     "categories": [
       "fabric",
       "forge",
@@ -4129,11 +4130,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-11-13T23:13:57.212151+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-21T05:52:26+00:00",
+    "updated_at": "2026-12-21T15:43:46+00:00",
     "admin_locked": []
   },
   {
@@ -4601,7 +4603,7 @@
     },
     "is_verified": true,
     "author": "Keksuccino",
-    "downloads": 55527304,
+    "downloads": 55552094,
     "categories": [
       "fabric",
       "forge",
@@ -4629,11 +4631,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-11-17T23:00:35.949816+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-21T05:52:26+00:00",
+    "updated_at": "2026-12-21T15:43:46+00:00",
     "admin_locked": []
   },
   {
@@ -5829,7 +5832,7 @@
     },
     "is_verified": true,
     "author": "fzzyhmstrs",
-    "downloads": 47577909,
+    "downloads": 47630523,
     "categories": [
       "fabric",
       "forge",
@@ -5874,11 +5877,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2024-04-21T07:12:15.276277+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-21T05:52:26+00:00",
+    "updated_at": "2026-12-21T15:43:46+00:00",
     "admin_locked": []
   },
   {
@@ -6501,7 +6505,7 @@
     },
     "is_verified": true,
     "author": "isxander",
-    "downloads": 41600408,
+    "downloads": 41634870,
     "categories": [
       "fabric",
       "forge",
@@ -6534,11 +6538,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-03-17T20:44:31.607662+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-21T05:52:28+00:00",
+    "updated_at": "2026-12-21T15:43:47+00:00",
     "admin_locked": []
   },
   {
