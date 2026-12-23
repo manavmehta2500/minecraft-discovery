@@ -2569,7 +2569,7 @@
     },
     "is_verified": true,
     "author": "Miraculixx",
-    "downloads": 116507873,
+    "downloads": 116808436,
     "categories": [
       "bukkit",
       "cursed",
@@ -2620,11 +2620,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2023-05-27T18:02:21.144599+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-23T00:33:15+00:00",
+    "updated_at": "2026-12-23T21:23:28+00:00",
     "admin_locked": []
   },
   {
@@ -3898,7 +3899,7 @@
     },
     "is_verified": true,
     "author": "Serilum",
-    "downloads": 75080559,
+    "downloads": 75160819,
     "categories": [
       "fabric",
       "forge",
@@ -3939,7 +3940,7 @@
     ],
     "published_at": "2022-08-30T10:44:01.264939+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-23T00:33:16+00:00",
+    "updated_at": "2026-12-23T21:23:30+00:00",
     "admin_locked": []
   },
   {
@@ -4443,7 +4444,7 @@
     },
     "is_verified": true,
     "author": "Miraculixx",
-    "downloads": 87316277,
+    "downloads": 87591730,
     "categories": [
       "equipment",
       "fabric",
@@ -4470,11 +4471,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2025-03-27T22:25:52.213186+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-23T00:33:15+00:00",
+    "updated_at": "2026-12-23T21:23:28+00:00",
     "admin_locked": []
   },
   {
@@ -7781,7 +7783,7 @@
     },
     "is_verified": true,
     "author": "Motschen",
-    "downloads": 33173511,
+    "downloads": 33228793,
     "categories": [
       "fabric",
       "forge",
@@ -7849,11 +7851,12 @@
       "mc_version:26.2",
       "mc_version:26.2-pre-3",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2021-06-01T14:51:21.610099+00:00",
     "discovered_at": "2026-10-24T01:41:16+00:00",
-    "updated_at": "2026-12-23T00:33:18+00:00",
+    "updated_at": "2026-12-23T21:23:31+00:00",
     "admin_locked": []
   },
   {
