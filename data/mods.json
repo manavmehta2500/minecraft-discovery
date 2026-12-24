@@ -1501,7 +1501,7 @@
     },
     "is_verified": true,
     "author": "RaphiMC",
-    "downloads": 147301767,
+    "downloads": 147459526,
     "categories": [
       "fabric",
       "forge",
@@ -1543,7 +1543,7 @@
     ],
     "published_at": "2022-10-01T16:26:11.439503+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-24T02:44:20+00:00",
+    "updated_at": "2026-12-24T17:49:00+00:00",
     "admin_locked": []
   },
   {
@@ -6612,7 +6612,7 @@
     },
     "is_verified": true,
     "author": "ThatGravyBoat",
-    "downloads": 39184018,
+    "downloads": 39214087,
     "categories": [
       "fabric",
       "forge",
@@ -6649,7 +6649,7 @@
     ],
     "published_at": "2022-11-17T00:56:41.383965+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-24T02:44:23+00:00",
+    "updated_at": "2026-12-24T17:49:02+00:00",
     "admin_locked": []
   },
   {
