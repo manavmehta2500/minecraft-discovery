@@ -4213,7 +4213,7 @@
     },
     "is_verified": true,
     "author": "YaLTeR",
-    "downloads": 68850556,
+    "downloads": 68888374,
     "categories": [
       "fabric",
       "forge",
@@ -4262,7 +4262,7 @@
     ],
     "published_at": "2021-03-20T15:55:49.895120+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-27T00:55:30+00:00",
+    "updated_at": "2026-12-27T15:26:25+00:00",
     "admin_locked": []
   },
   {
@@ -4657,7 +4657,7 @@
     },
     "is_verified": true,
     "author": "thedarkcolour",
-    "downloads": 57293744,
+    "downloads": 57316678,
     "categories": [
       "forge",
       "library",
@@ -4714,7 +4714,7 @@
     ],
     "published_at": "2021-02-03T19:23:12.168918+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-27T00:55:30+00:00",
+    "updated_at": "2026-12-27T15:26:25+00:00",
     "admin_locked": []
   },
   {
@@ -4731,7 +4731,7 @@
     },
     "is_verified": true,
     "author": "dzwdz",
-    "downloads": 55979764,
+    "downloads": 56034440,
     "categories": [
       "decoration",
       "fabric",
@@ -4782,7 +4782,7 @@
     ],
     "published_at": "2022-10-17T14:59:36.612208+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-27T00:55:30+00:00",
+    "updated_at": "2026-12-27T15:26:25+00:00",
     "admin_locked": []
   },
   {
@@ -6065,7 +6065,7 @@
     },
     "is_verified": true,
     "author": "MisterPeModder",
-    "downloads": 44087955,
+    "downloads": 44128546,
     "categories": [
       "fabric",
       "forge",
@@ -6101,11 +6101,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-07-16T03:01:45.246757+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-27T00:55:32+00:00",
+    "updated_at": "2026-12-27T15:26:26+00:00",
     "admin_locked": []
   },
   {
