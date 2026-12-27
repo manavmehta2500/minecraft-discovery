@@ -4657,7 +4657,7 @@
     },
     "is_verified": true,
     "author": "thedarkcolour",
-    "downloads": 57316678,
+    "downloads": 57354034,
     "categories": [
       "forge",
       "library",
@@ -4714,7 +4714,7 @@
     ],
     "published_at": "2021-02-03T19:23:12.168918+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-27T15:26:25+00:00",
+    "updated_at": "2026-12-27T20:45:10+00:00",
     "admin_locked": []
   },
   {
@@ -6868,7 +6868,7 @@
     },
     "is_verified": true,
     "author": "masa",
-    "downloads": 41703604,
+    "downloads": 41763487,
     "categories": [
       "fabric",
       "forge",
@@ -6974,7 +6974,7 @@
     ],
     "published_at": "2024-01-05T00:55:14.743969+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-27T00:55:32+00:00",
+    "updated_at": "2026-12-27T20:45:11+00:00",
     "admin_locked": []
   },
   {
