@@ -4552,7 +4552,7 @@
     },
     "is_verified": true,
     "author": "creativemd",
-    "downloads": 58829658,
+    "downloads": 58851894,
     "categories": [
       "fabric",
       "forge",
@@ -4586,11 +4586,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2021-08-17T09:10:08.972681+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-28T01:19:41+00:00",
+    "updated_at": "2026-12-28T09:56:30+00:00",
     "admin_locked": []
   },
   {
@@ -5687,7 +5688,7 @@
     },
     "is_verified": true,
     "author": "creativemd",
-    "downloads": 43191494,
+    "downloads": 43204757,
     "categories": [
       "decoration",
       "fabric",
@@ -5724,11 +5725,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2021-08-17T09:26:03.852346+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-28T01:19:42+00:00",
+    "updated_at": "2026-12-28T09:56:32+00:00",
     "admin_locked": []
   },
   {
