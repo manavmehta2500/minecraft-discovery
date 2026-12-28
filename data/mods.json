@@ -1902,7 +1902,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 126864432,
+    "downloads": 126925086,
     "categories": [
       "adventure",
       "fabric",
@@ -1959,7 +1959,7 @@
     ],
     "published_at": "2023-04-22T18:06:33.825340+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-28T01:19:40+00:00",
+    "updated_at": "2026-12-28T20:53:35+00:00",
     "admin_locked": []
   },
   {
@@ -2150,7 +2150,7 @@
     },
     "is_verified": true,
     "author": "thexaero",
-    "downloads": 111582885,
+    "downloads": 111638795,
     "categories": [
       "adventure",
       "fabric",
@@ -2207,7 +2207,7 @@
     ],
     "published_at": "2023-04-22T18:06:37.599573+00:00",
     "discovered_at": "2026-08-24T21:40:49+00:00",
-    "updated_at": "2026-12-28T01:19:40+00:00",
+    "updated_at": "2026-12-28T20:53:35+00:00",
     "admin_locked": []
   },
   {
@@ -3683,7 +3683,7 @@
     },
     "is_verified": true,
     "author": "FX",
-    "downloads": 81516301,
+    "downloads": 81600187,
     "categories": [
       "fabric",
       "library",
@@ -3755,11 +3755,12 @@
       "mc_version:26.1.2",
       "mc_version:26.2",
       "mc_version:26.3",
-      "mc_version:26.4"
+      "mc_version:26.4",
+      "mc_version:26.4.1"
     ],
     "published_at": "2022-06-02T22:36:08.467225+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-28T01:19:40+00:00",
+    "updated_at": "2026-12-28T20:53:35+00:00",
     "admin_locked": []
   },
   {
@@ -4732,7 +4733,7 @@
     },
     "is_verified": true,
     "author": "dzwdz",
-    "downloads": 56084154,
+    "downloads": 56155985,
     "categories": [
       "decoration",
       "fabric",
@@ -4783,7 +4784,7 @@
     ],
     "published_at": "2022-10-17T14:59:36.612208+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-28T01:19:41+00:00",
+    "updated_at": "2026-12-28T20:53:36+00:00",
     "admin_locked": []
   },
   {
@@ -5158,7 +5159,7 @@
     },
     "is_verified": true,
     "author": "Jerozgen",
-    "downloads": 46790781,
+    "downloads": 46812225,
     "categories": [
       "fabric",
       "optimization",
@@ -5212,7 +5213,7 @@
     ],
     "published_at": "2021-09-14T13:47:46.722392+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-28T01:19:41+00:00",
+    "updated_at": "2026-12-28T20:53:36+00:00",
     "admin_locked": []
   },
   {
@@ -5229,7 +5230,7 @@
     },
     "is_verified": true,
     "author": "MehVahdJukaar",
-    "downloads": 45807794,
+    "downloads": 45856030,
     "categories": [
       "fabric",
       "forge",
@@ -5253,7 +5254,7 @@
     ],
     "published_at": "2022-06-21T07:56:14.814685+00:00",
     "discovered_at": "2026-08-24T21:40:51+00:00",
-    "updated_at": "2026-12-28T01:19:41+00:00",
+    "updated_at": "2026-12-28T20:53:36+00:00",
     "admin_locked": []
   },
   {
@@ -6617,7 +6618,7 @@
     },
     "is_verified": true,
     "author": "ThatGravyBoat",
-    "downloads": 39384227,
+    "downloads": 39426131,
     "categories": [
       "fabric",
       "forge",
@@ -6654,7 +6655,7 @@
     ],
     "published_at": "2022-11-17T00:56:41.383965+00:00",
     "discovered_at": "2026-08-24T21:40:52+00:00",
-    "updated_at": "2026-12-28T01:19:42+00:00",
+    "updated_at": "2026-12-28T20:53:37+00:00",
     "admin_locked": []
   },
   {
